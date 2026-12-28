@@ -14,7 +14,7 @@
   // Home Exercise Program (from the clinic's Home_Exercise_Program handout)
   var HEP = [
     { id: "calf", n: 1, addedOn: "2026-09-26", name: "Calf Pin-and-Stretch", area: "Foot / Calf", when: "Any time of day",
-      img: "assets/hep-1-calf-pin-and-stretch-animated-v2.svg", alt: "Animated seated figure with bum on the ground, hip bent to connect torso and leg, ball under the calf, foot pumping up and down at the ankle",
+      img: "assets/hep-1-calf-pin-and-stretch-photo.jpg", alt: "Photo-style illustration of Matt seated on a mat, bum on the ground, one leg extended with a ball under the calf, the other leg bent for support",
       steps: [
         "Sit on a hard floor with a lacrosse ball (or similar firm ball) under your calf.",
         "Rest the weight of your leg on the ball to pin the calf muscle.",
@@ -31,7 +31,7 @@
       ],
       purpose: "Reduce tension along the underside of the foot.", dose: "Time: 2 minutes" },
     { id: "hamstring", n: 3, addedOn: "2026-09-26", name: "Hamstring Loading with Band", area: "Hip / Hamstring", when: "Lying on your back",
-      img: "assets/hep-3-hamstring-loading-band-animated.svg", alt: "Animated figure lying on the back, driving the heel down against a band while turning the ankle in and out",
+      img: "assets/hep-3-hamstring-loading-band-photo.jpg", alt: "Photo-style illustration of Matt seated with legs extended, a resistance band looped around the foot, pulling back on the band with one hand",
       steps: [
         "Lie on your back with the resistance band positioned as shown in clinic.",
         "Drive your heel down into the floor against the band.",
@@ -48,7 +48,7 @@
       ],
       purpose: "Reduce tightness in the muscles on top of the foot and toes.", dose: "Time: 2 minutes" },
     { id: "heelBall", n: 5, addedOn: "2026-10-09", name: "Ball-Squeeze Heel Raise", area: "Foot / Calf", when: "Standing",
-      img: "assets/hep-5-heel-ball-raise-animated.svg", alt: "Animated standing heel raise with a small ball squeezed between the heels, looping up and down",
+      img: "assets/hep-5-heel-ball-raise-photo.jpg", alt: "Photo-style illustration of Matt standing, holding a counter for balance, a ball squeezed between his heels",
       steps: [
         "Stand with feet hip-width apart, holding onto a counter or chair for balance.",
         "Squeeze a small ball between your heels — just enough pressure to hold it in place.",
@@ -57,7 +57,7 @@
       ],
       purpose: "Builds calf strength while reinforcing straight heel alignment, which takes strain off the plantar fascia.", dose: "Reps: 20 &middot; Sets: 3" },
     { id: "lunge", n: 6, addedOn: "2026-10-21", name: "Elevated Rear-Foot Lunge", area: "Hip / Leg", when: "Standing, back foot elevated",
-      img: "assets/hep-6-lunge-animated.svg", alt: "Animated standing lunge with the back foot resting on an elevated surface such as a couch, looping the crouch down and up on the front leg",
+      img: "assets/hep-6-lunge-photo.jpg", alt: "Photo-style illustration of Matt standing, back foot resting on the couch behind him, crouching down on the front leg",
       steps: [
         "Stand a couple of feet in front of a couch or other sturdy elevated surface, facing away from it.",
         "Rest the top of your back foot on the elevated surface behind you.",
@@ -66,7 +66,7 @@
       ],
       purpose: "Builds single-leg strength and control through the front hip and leg, supporting your return to volleyball and basketball.", dose: "Reps: 10 &middot; Sets: 2" },
     { id: "wristExt", n: 7, addedOn: "2026-10-09", name: "Wrist Extension Lift", area: "Forearm / Wrist", when: "Seated at a table",
-      img: "assets/hep-7-wrist-extension-animated.svg", alt: "Animated forearm flat on a table, looping the hand lifting up at the wrist while holding a weight",
+      img: "assets/hep-7-wrist-extension-photo.jpg", alt: "Photo-style illustration of Matt seated, forearm supported, lifting a dumbbell at the wrist",
       steps: [
         "Sit at a table. Rest your forearm flat on it, palm facing down, with your elbow and forearm staying still the whole time.",
         "Hold a 10 lb weight in your hand, which hangs just past the edge of the table.",
