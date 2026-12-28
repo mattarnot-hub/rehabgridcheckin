@@ -30,15 +30,15 @@
         "Keep the pressure light to moderate."
       ],
       purpose: "Reduce tension along the underside of the foot.", dose: "Time: 2 minutes" },
-    { id: "hamstring", n: 3, addedOn: "2026-09-26", name: "Hamstring Loading with Band", area: "Hip / Hamstring", when: "Lying on your back",
+    { id: "hamstring", n: 3, addedOn: "2026-09-26", name: "Hamstring Loading with Band", area: "Hip / Hamstring", when: "Seated, legs extended",
       img: "assets/hep-3-hamstring-loading-band-photo.jpg", alt: "Photo-style illustration of Matt seated with legs extended, a resistance band looped around the foot, pulling back on the band with one hand",
       steps: [
-        "Lie on your back with the resistance band positioned as shown in clinic.",
-        "Drive your heel down into the floor against the band.",
-        "While holding the drive, slowly turn the ankle in (inversion) and out (eversion) under control.",
+        "Sit with your legs extended in front of you, band looped around your foot.",
+        "Pull back on the band with your hand to add resistance.",
+        "Press your heel forward into the band, loading the hamstring, and hold.",
         "Release slowly. Take your time on the way back; the slow release is the most important part."
       ],
-      purpose: "Improve hamstring activation and ankle range of motion together.", dose: "Sets: 4 &middot; Reps: 8" },
+      purpose: "Improve hamstring activation and loading tolerance.", dose: "Sets: 4 &middot; Reps: 8" },
     { id: "toes", n: 4, addedOn: "2026-09-26", name: "Toe Mobility", area: "", when: "End of day",
       img: "assets/hep-4-toe-mobility-animated.svg", alt: "Animated foot diagrams: toes spreading apart, and toes curling downward then straightening",
       steps: [
