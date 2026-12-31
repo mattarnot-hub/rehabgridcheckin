@@ -85,7 +85,7 @@
       ],
       purpose: "Builds tendon tolerance through a sustained hold plus a slow, loaded lowering phase.", dose: "Weight: 10 lb &middot; Reps: 2&ndash;3 &middot; ~8 sec per rep" },
     { id: "wristStretch", n: 9, addedOn: "2026-10-09", name: "Single-Leg Impact Hops — Right Foot", area: "Right Foot / Ankle", when: "Standing, on a soft surface",
-      img: "assets/hep-9-single-leg-hop-photo.jpg", alt: "Photo of Matt captured mid-air during a single-leg hop, one knee tucked up and the other leg extending down to land on the right foot",
+      img: "assets/hep-9-single-leg-balance-photo.jpg", alt: "Photo-style illustration of Matt standing on one leg with the other knee raised, the single-leg landing position used for the hop",
       steps: [
         "Stand on your right foot only, with a soft bend in the knee.",
         "Hop a small distance off the ground off that same right foot.",
