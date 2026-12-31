@@ -22,11 +22,12 @@
         "Move the ball to a new spot along the calf and repeat. Avoid placing the ball directly behind the knee."
       ],
       purpose: "Release calf tension and improve ankle mobility.", dose: "Time: 2 minutes" },
-    { id: "plantar", n: 2, addedOn: "2026-09-26", name: "Plantar Fascia Rolling", area: "", when: "End of day",
-      img: "assets/hep-2-plantar-fascia-rolling-animated-v2.svg", alt: "Animated figure seated upright with hips at the back of the chair and shin vertical to the floor, a ball rolling under the arch of the foot from heel to ball",
+    { id: "plantar", n: 2, addedOn: "2026-09-26", name: "Plantar Fascia Rolling", area: "", when: "Standing",
+      img: "assets/hep-2-plantar-fascia-rolling-photo.jpg", alt: "Photo-style illustration of Matt standing, one hand on his hip for balance, rolling a ball under the sole of his foot",
       steps: [
-        "Sit in a chair with a ball under the sole of your foot.",
-        "Roll gently from the heel to the ball of the foot, covering the entire sole.",
+        "Stand with one hand on your hip or a wall for balance.",
+        "Place a ball under the sole of one foot, with a slight bend in that knee.",
+        "Roll the ball from the heel to the ball of the foot, covering the entire sole.",
         "Keep the pressure light to moderate."
       ],
       purpose: "Reduce tension along the underside of the foot.", dose: "Time: 2 minutes" },
@@ -40,7 +41,7 @@
       ],
       purpose: "Improve hamstring activation and loading tolerance.", dose: "Sets: 4 &middot; Reps: 8" },
     { id: "toes", n: 4, addedOn: "2026-09-26", name: "Toe Mobility", area: "", when: "End of day",
-      img: "assets/hep-4-toe-mobility-animated.svg", alt: "Animated foot diagrams: toes spreading apart, and toes curling downward then straightening",
+      img: "assets/hep-4-toe-mobility-photo.jpg", alt: "Photo-style illustration of Matt's foot resting on his opposite knee, toes spread apart by hand",
       steps: [
         "Sit with your foot resting on the opposite knee.",
         "Using your hand, gently spread the toes apart (splay).",
@@ -75,7 +76,7 @@
       ],
       purpose: "Strengthens the tendons on the back of the forearm feeding into the wrist.", dose: "Weight: 10 lb &middot; Reps: 10 &middot; Sets: 3" },
     { id: "wristFlex", n: 8, addedOn: "2026-10-09", name: "Weighted Wrist Curl — Palm Up", area: "Forearm / Wrist", when: "Seated at a table",
-      img: "assets/hep-8-palm-up-curl-animated-v2.svg", alt: "Animated forearm flat on a table, wrist resting flat or slightly lower than the arm, palm up, holding a dumbbell that lifts at the wrist, holds, then lowers slowly",
+      img: "assets/hep-8-palm-up-curl-photo.jpg", alt: "Photo-style illustration of Matt seated in an armchair, forearm resting on the armrest, holding a dumbbell at the wrist",
       steps: [
         "Sit at a table. Rest your forearm flat on it, palm facing up, holding a 10 lb dumbbell. Keep your forearm and elbow still.",
         "Curl your wrist up, lifting the weight toward you.",
@@ -83,17 +84,18 @@
         "Lower back down slowly, over about 3 seconds, to load the tendon on the way down. That's one rep — about 8 seconds total."
       ],
       purpose: "Builds tendon tolerance through a sustained hold plus a slow, loaded lowering phase.", dose: "Weight: 10 lb &middot; Reps: 2&ndash;3 &middot; ~8 sec per rep" },
-    { id: "wristStretch", n: 9, addedOn: "2026-10-09", name: "Weighted Wrist Curl — Cup Grip", area: "Forearm / Wrist", when: "Seated at a table",
-      img: "assets/hep-9-cup-grip-curl-animated-v3.svg", alt: "Animated forearm flat on a table, wrist drooping noticeably lower than the arm at rest, fist cupped around the bottom of a dumbbell held upright, lifting at the wrist, holding, then lowering slowly",
+    { id: "wristStretch", n: 9, addedOn: "2026-10-09", name: "Single-Leg Impact Hops — Right Foot", area: "Right Foot / Ankle", when: "Standing, on a soft surface",
+      img: "assets/hep-9-single-leg-hop-photo.jpg", alt: "Photo of Matt captured mid-air during a single-leg hop, one knee tucked up and the other leg extending down to land on the right foot",
       steps: [
-        "Sit at a table. Rest your forearm flat on it. Hold a 10 lb dumbbell by its bottom end, so your hand is shaped like you're holding a cup. Keep your forearm and elbow still.",
-        "Lift the weight up, curling at the wrist.",
-        "Hold at the top for 5 seconds.",
-        "Lower back down slowly, over about 3 seconds, to load the tendon on the way down. That's one rep — about 8 seconds total."
+        "Stand on your right foot only, with a soft bend in the knee.",
+        "Hop a small distance off the ground off that same right foot.",
+        "Land softly back on the right foot, absorbing the impact through your ankle, knee, and hip rather than landing stiff-legged.",
+        "Reset your balance fully between hops. Mild fatigue is expected; stop if you feel sharp pain under the heel or arch."
       ],
-      purpose: "Same hold-and-slow-lower loading as the palm-up curl, from a cup grip to vary the load through the wrist.", dose: "Weight: 10 lb &middot; Reps: 2&ndash;3 &middot; ~8 sec per rep" },
+      purpose: "Builds the right foot's tolerance for repeated impact loading, needed for a safe return to running, volleyball, and basketball.",
+      dose: "Reps: 8&ndash;10 &middot; Sets: 2 (placeholder &mdash; confirm with Karim)" },
     { id: "pronationBand", n: 10, addedOn: "2026-11-09", name: "Resisted Forearm Pronation", area: "Forearm / Wrist", when: "Seated at a table",
-      img: "assets/hep-10-band-pronation-animated.svg", alt: "Animated forearm flat on a table holding a resistance band, rotating the pinky side of the hand up and to the left against the band",
+      img: "assets/hep-10-band-pronation-photo.jpg", alt: "Photo-style illustration of Matt seated, holding a resistance band handle in his hand, forearm engaged, rotating the wrist against the band",
       steps: [
         "Sit at a table. Rest your forearm flat on it, holding one end of a resistance band in a neutral grip (thumb up), with the other end anchored or held taut to your left.",
         "Keeping your forearm and elbow still, rotate your wrist so the pinky side of your hand rotates up and to the left, against the band's resistance.",
@@ -102,7 +104,7 @@
       purpose: "Strengthens the forearm pronator muscles on the pinky side — a likely muscular (not tendon) source of the discomfort there. Mild discomfort is expected; stop if it sharpens.",
       dose: "Reps: 12 &middot; Sets: 2" },
     { id: "nightBoot", n: 11, addedOn: "2026-10-09", name: "Night Dorsiflexion Boot", area: "Right Foot", when: "Overnight",
-      img: "assets/hep-10-night-boot-animated.svg", alt: "Right foot held at a 90 degree angle in a night boot, with a soft ambient zzz pulse",
+      img: "assets/hep-11-night-boot-photo.jpg", alt: "Photo-style illustration of Matt's right foot strapped into a night boot, held at a 90 degree angle to the shin",
       steps: [
         "Before bed, put on the night boot on your right foot as shown by the clinic.",
         "Check that your foot is held at a 90° angle to your shin, not pointed down.",
